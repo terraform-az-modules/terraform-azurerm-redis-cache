@@ -69,7 +69,7 @@ module "log-analytics" {
 ##-----------------------------------------------------------------------------
 module "vault" {
   source                        = "terraform-az-modules/key-vault/azurerm"
-  version                       = "3.2.0"
+  version                       = "3.2.1"
   name                          = "core"
   environment                   = "dev"
   custom_name                   = "fikje40f93"
